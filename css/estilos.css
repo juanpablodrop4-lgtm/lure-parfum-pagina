@@ -1,0 +1,194 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #000;
+    color: white;
+
+}
+
+.header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #000;
+
+}
+
+.logo img {
+    width: 120px;
+
+}
+
+
+.nav{
+
+    display: flex;
+    gap: 25px;
+}
+
+.nav a {
+
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-btn{
+
+    display: none;
+}
+
+.hero {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    min-height: 500px;
+    padding: 40px;
+
+
+}
+
+.hero-texto{
+
+    max-width: 450px;
+    justify-content: center;
+}
+
+.hero-texto h1{
+
+    gap: 35px;
+    margin-bottom: 10px;
+}
+
+.hero-texto p {
+    text-align: center;
+    
+}
+
+.boton {
+
+    display: inline-block;
+    margin-top: 20px ;
+    padding: 14px 32px;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.menu-btn{
+    display: block;
+    background: none;
+    border: 1px solid white;
+    color: wheat;
+    padding: 8px 12 px;
+    cursor: pointer;
+}
+
+.hero-imagen img {
+
+    width: 300px;
+    border-radius: 10px;
+}
+.sobre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 40px;
+    padding: 80px;
+    background-color: #111;
+
+}
+
+.columna {
+    flex: 1;
+    text-align: center;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 40px 80px;
+    gap: 40px;
+    text-align: center;
+
+}
+
+.tarjeta {
+
+    flex: 1 1 250px;
+    background-color: #1a1a1a;
+    padding: 25px;
+    border-radius: 40px;
+    text-align: center;
+
+}
+
+.tarjeta h3{
+    color: #d4af37;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 80px;
+    background-color: #000;
+
+}
+
+.footer p {
+    color: #d4af37;
+}
+
+.redes {
+    display: flex;
+    gap: 20px;
+
+
+}
+
+.redes a {
+    color: #d4af37;
+    text-decoration: none;
+}
+
+@media (max-width: 768px){
+
+    .header{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sobre{
+        flex-direction: column;
+    }
+
+    .footer{
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+@media ( max-width: 480px) {
+
+    .galeria{
+        flex-direction: column;
+    }
+
+    .nav {
+        flex-direction: column;
+    }
+}
+
